@@ -1,17 +1,31 @@
 {
-  "name": "orbivision-workspace",
-  "version": "2.0.0",
+  "name": "frontend",
   "private": true,
-  "description": "ORBIVISION Creative Technology Agency — Unified Stack",
+  "version": "0.0.0",
+  "type": "module",
   "scripts": {
-    "dev": "concurrently -n \"backend,frontend\" -c \"cyan,magenta\" \"cd backend && python -m uvicorn main:app --host 127.0.0.1 --port 8000 --reload\" \"cd frontend && npm run dev\"",
-    "dev:backend": "cd backend && python -m uvicorn main:app --host 127.0.0.1 --port 8000 --reload",
-    "dev:frontend": "cd frontend && npm run dev",
-    "lint": "cd frontend && npm run lint",
-    "build": "cd frontend && npm run build",
-    "test": "cd backend && python -m unittest test_api.py"
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "canvas-confetti": "^1.9.4",
+    "framer-motion": "^14.14.0",
+    "lucide-react": "^1.74.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0"
   },
   "devDependencies": {
-    "concurrently": "^9.1.2"
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "autoprefixer": "^10.6.2",
+    "oxlint": "^1.90.0",
+    "postcss": "^8.5.33",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.3.6"
   }
 }
